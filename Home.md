@@ -1,6 +1,7 @@
 # SmartCampus 
 ### SmartCampus is a web-based infrastructure management/student support platform for [KB Campus](https://www.facebook.com/kbu.edu.ge/) 
-### For server deployment we use [Apache Tomcat 9](https://tomcat.apache.org/download-90.cgi)
+### For server deployment we use [Apache Tomcat 9](https://tomcat.apache.org/download-90.cgi), [Java EE 6](http://docs.oracle.com/javaee/6/tutorial/doc/) and [Java 8](http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html)
+### We use [ES6 ECMAScript 6](http://es6-features.org/#Constants) as our scripting language.
 
 ## SmartCampus Project: First Sprint
 For the first sprint we made home page with 3 links and google sign in button (which does nothing else, but signs you in and signs you out). only one page is working yet: searching for rooms.
